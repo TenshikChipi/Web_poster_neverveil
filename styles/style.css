@@ -1,0 +1,413 @@
+body {
+    margin: 0;
+    background: #031c14;
+    container-type: inline-size;
+}
+
+
+.poster {
+    position: relative;
+    overflow: hidden;
+    font-size: calc(100cqw / 1440);
+    height: 2573em;
+}
+
+img {
+    position: absolute;
+    height: auto;
+}
+
+
+.tree,
+.lights {
+    pointer-events: none;
+}
+
+header {
+    position: absolute;
+    top: 337em;
+    left: 401em;
+    width: 600em;
+    text-align: center;
+}
+
+p {
+    font: 20em/1 "Century Gothic", sans-serif;
+    color: #fff;
+}
+
+h1 {
+    margin-top: 0.2em;
+    font: 100em/1.1 "Roscha", serif;
+    color: #ffebcd;
+}
+
+
+.tree {
+    left: 0;
+    top: 0;
+    width: 100%;
+}
+
+.lights {
+    left: 0;
+    top: 7em;
+    width: 100%;
+}
+
+.cane {
+    left: 54em;
+    top: 65em;
+    width: 174em;
+}
+
+.fairy {
+    left: 317em;
+    top: 46em;
+    width: 229em;
+}
+
+.wand {
+    left: 672em;
+    top: 42em;
+    width: 181em;
+}
+
+.bells {
+    left: 873em;
+    top: 0;
+    width: 307em;
+}
+
+.moon {
+    left: 1252em;
+    top: 87em;
+    width: 158em;
+}
+
+.bauble {
+    left: 31em;
+    top: 374em;
+    width: 165em;
+}
+
+.gift {
+    left: 217em;
+    top: 364em;
+    width: 137em;
+}
+
+.candy {
+    left: 971em;
+    top: 350em;
+    width: 230em;
+}
+
+.book {
+    left: 1241em;
+    top: 352em;
+    width: 199em;
+}
+
+.star {
+    left: 54em;
+    top: 668em;
+    width: 212em;
+}
+
+.mitten {
+    left: 307em;
+    top: 685em;
+    width: 155em;
+}
+
+.ball {
+    left: 637em;
+    top: 704em;
+    width: 199em;
+}
+
+.key {
+    left: 917em;
+    top: 648em;
+    width: 245em;
+}
+
+.door {
+    left: 1140em;
+    top: 650em;
+    width: 296em;
+}
+
+.bow {
+    left: 382em;
+    top: 1007em;
+    width: 612em;
+}
+
+.lamp {
+    left: 106em;
+    top: 1235em;
+    width: 291em;
+}
+
+.pryanik {
+    left: 1037em;
+    top: 1227em;
+    width: 230em;
+}
+
+.socks {
+    left: 109em;
+    top: 1557em;
+    width: 182em;
+}
+
+.horse {
+    left: 1029em;
+    top: 1672em;
+    width: 308em;
+}
+
+.elf {
+    left: 384em;
+    top: 1363em;
+    width: 671em;
+}
+
+.hands {
+    left: 447em;
+    top: 1988em;
+    width: 552em;
+}
+
+/* Подарки у нижнего края */
+.pink-box {
+    left: 0;
+    top: 2003em;
+    width: 446.5em;
+}
+
+.round-box {
+    left: 223em;
+    top: 2256.5em;
+    width: 346.5em;
+}
+
+.small-box {
+    left: 98.25em;
+    top: 2331.5em;
+    width: 243em;
+}
+
+.striped-box {
+    left: 443.5em;
+    top: 2112em;
+    width: 427.25em;
+}
+
+.purple-box {
+    left: 781em;
+    top: 2065.5em;
+    width: 413.75em;
+}
+
+.yellow-box {
+    left: 1120em;
+    top: 2257.75em;
+    width: 314em;
+}
+
+
+@media (max-width: 768px) {
+    .poster {
+        font-size: calc(100cqw / 393);
+        height: 1001em;
+    }
+
+    header {
+        left: 51em;
+        top: 170em;
+        width: 299em;
+    }
+
+    p {
+        font-size: 12em;
+    }
+
+    h1 {
+        font-size: 48em;
+        margin-top: 0.11em;
+    }
+
+    .lights {
+        left: 2.25em;
+        top: 8.25em;
+        width: 386.5em;
+    }
+
+    .cane {
+        left: 24em;
+        top: 23em;
+        width: 70em;
+    }
+
+    .fairy {
+        left: 102em;
+        top: 31em;
+        width: 92em;
+    }
+
+    .wand {
+        left: 202em;
+        top: 26em;
+        width: 71em;
+    }
+
+    .bells {
+        left: -3em;
+        top: 143em;
+        width: 89em;
+    }
+
+    .moon {
+        left: 288em;
+        top: 63em;
+        width: 89em;
+    }
+
+    .bauble {
+        left: -12em;
+        top: 411em;
+        width: 75em;
+    }
+
+    .gift {
+        left: 4em;
+        top: 277em;
+        width: 74em;
+    }
+
+    .candy {
+        left: 297em;
+        top: 240em;
+        width: 91em;
+    }
+
+    .book {
+        left: 338em;
+        top: 189em;
+        width: 41em;
+        rotate: 18deg;
+    }
+
+    .star {
+        display: none;
+    }
+
+    .mitten {
+        left: 75em;
+        top: 354em;
+        width: 65em;
+    }
+
+    .ball {
+        left: 163em;
+        top: 378em;
+        width: 68em;
+    }
+
+    .key {
+        left: 239em;
+        top: 343em;
+        width: 56em;
+    }
+
+    .door {
+        left: 275em;
+        top: 345em;
+        width: 117em;
+    }
+
+    .bow {
+        left: 95em;
+        top: 469em;
+        width: 218em;
+    }
+
+    .lamp {
+        left: 14em;
+        top: 556em;
+        width: 97em;
+    }
+
+    .pryanik {
+        left: 300em;
+        top: 562em;
+        width: 64em;
+    }
+
+    .socks {
+        left: 19em;
+        top: 657em;
+        width: 67em;
+        rotate: 1deg;
+    }
+
+    .horse {
+        left: 289em;
+        top: 688em;
+        width: 90em;
+        rotate: -11deg;
+    }
+
+    .elf {
+        left: 105em;
+        top: 603em;
+        width: 194em;
+    }
+
+    .hands {
+        left: 130em;
+        top: 810em;
+        width: 139em;
+    }
+
+    .pink-box {
+        left: -12.5em;
+        top: 819em;
+        width: 139.25em;
+    }
+
+    .round-box {
+        left: 54em;
+        top: 910.5em;
+        width: 108em;
+    }
+
+    .small-box {
+        left: 9em;
+        top: 921em;
+        width: 81em;
+    }
+
+    .striped-box {
+        left: 119em;
+        top: 869.5em;
+        width: 132.5em;
+        rotate: -6deg;
+    }
+
+    .purple-box {
+        left: 219em;
+        top: 847em;
+        width: 129.25em;
+        rotate: -8.25deg;
+    }
+
+    .yellow-box {
+        left: 306em;
+        top: 893em;
+        width: 108em;
+    }
+}
